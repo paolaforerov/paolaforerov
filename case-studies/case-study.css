@@ -1,0 +1,436 @@
+/* Case study page layout */
+
+.cs-page {
+  padding-top: var(--site-header-offset);
+  min-height: 100vh;
+}
+
+.cs-container {
+  max-width: 52rem;
+}
+
+/* ── Header ── */
+
+.cs-header {
+  padding-block: var(--space-xl) var(--space-lg);
+  border-bottom: 1px dashed #ccc;
+}
+
+.cs-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--brand-amethyst);
+  text-decoration: none;
+  margin-bottom: var(--space-lg);
+  transition: color 0.2s ease;
+}
+
+.cs-back:hover { color: var(--brand-muted); }
+
+.cs-back:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.cs-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: var(--space-md);
+}
+
+.cs-tag {
+  font-family: var(--font-ui);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand-amethyst);
+  background: rgba(91, 75, 138, 0.07);
+  border: 1px solid rgba(91, 75, 138, 0.18);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.75rem;
+}
+
+.cs-title {
+  margin: 0 0 var(--space-sm);
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+}
+
+.cs-subtitle {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* ── Video placeholder ── */
+
+.cs-video {
+  margin-block: var(--space-xl);
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.cs-video__frame {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-card-lg);
+  overflow: hidden;
+}
+
+.cs-video__frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.cs-video__play {
+  width: 72px;
+  height: 72px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.cs-video__frame:hover .cs-video__play {
+  background: rgba(220, 206, 64, 0.25);
+  border-color: var(--electric-lime);
+  transform: scale(1.08);
+}
+
+.cs-video__caption {
+  margin: var(--space-xs) 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+/* ── Body / prose ── */
+
+.cs-body {
+  padding-block: var(--space-lg) var(--space-2xl);
+}
+
+.cs-section {
+  margin-bottom: var(--space-xl);
+}
+
+.cs-eyebrow {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-ui);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brand-muted);
+}
+
+.cs-section-title {
+  margin: 0 0 var(--space-md);
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--color-text);
+}
+
+.cs-prose {
+  margin: 0 0 var(--space-md);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+}
+
+/* ── Email card ── */
+
+.cs-email-card {
+  margin-block: var(--space-lg);
+  border-radius: var(--radius-card-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  background: var(--color-bg);
+}
+
+.cs-email-card__header {
+  background: var(--brand-midnight);
+  padding: var(--space-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cs-email-card__header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.cs-email-card__subject {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.cs-email-card__time {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.cs-email-card__badge {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #fff;
+  background: var(--brand-amethyst);
+  border-radius: 8px;
+  padding: 0.35rem 0.85rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cs-email-card__body {
+  background: var(--color-surface);
+  padding: 0;
+}
+
+.cs-email-row {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: 0.5rem var(--space-md);
+  border-bottom: 1px solid var(--color-border);
+  transition: background 0.15s ease;
+}
+
+.cs-email-row:last-child {
+  border-bottom: none;
+}
+
+.cs-email-row:hover {
+  background: var(--color-work-band);
+}
+
+.cs-email-row__emoji {
+  font-family: var(--font-ui);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--brand-muted);
+  min-width: 2rem;
+  text-align: center;
+  padding-top: 3px;
+}
+
+.cs-email-row__content strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 0.2rem;
+}
+
+.cs-email-row__content p {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+/* ── Roadmap cards ── */
+
+.cs-roadmap {
+  margin-top: var(--space-lg);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+@media (max-width: 640px) {
+  .cs-roadmap {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cs-roadmap__card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card-lg);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cs-roadmap__top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cs-roadmap__num {
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--brand-muted);
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.cs-roadmap__rule {
+  flex: 1;
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: 0;
+}
+
+.cs-roadmap__title {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+.cs-roadmap__desc {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+/* ── Closing / quote ── */
+
+.cs-closing {
+  margin-top: var(--space-xl);
+  padding: var(--space-lg) var(--space-lg);
+  border-left: 3px solid var(--brand-amethyst);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.cs-quote {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--color-text);
+  font-style: normal;
+  letter-spacing: -0.01em;
+}
+
+.cs-quote__accent {
+  font-style: italic;
+  color: var(--brand-muted);
+}
+
+.cs-quote-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.65rem 1.35rem;
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--brand-amethyst);
+  background: rgba(197, 195, 74, 0.22);
+  border: 2px solid var(--brand-amethyst);
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 0 0 1px rgba(197, 195, 74, 0.55);
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.cs-quote-btn:hover {
+  background: rgba(197, 195, 74, 0.32);
+  border-color: var(--brand-amethyst-hover);
+  color: var(--brand-amethyst-hover);
+  transform: translateY(-2px);
+}
+
+.cs-demo-btn {
+  font-size: 0.9375rem;
+  padding: 0.75rem 2rem;
+}
+
+/* ── Legacy (other case study pages) ── */
+
+.cs-meta-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.cs-badge {
+  font-family: var(--font-ui);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-amethyst);
+  background: rgba(91, 75, 138, 0.08);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-pill);
+}
+
+.cs-year {
+  font-family: var(--font-ui);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  color: var(--color-text-muted);
+}
+
+.cs-result {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--brand-amethyst);
+}
+
+.cs-placeholder {
+  background: var(--color-work-band);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-card-lg);
+  padding: var(--space-xl) var(--space-lg);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+}
+
+.cs-placeholder p { margin: 0; }

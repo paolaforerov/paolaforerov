@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Win-Loss Agent — Paola Forero</title>
+  <meta name="description" content="A win-loss agent for early-stage AI teams that connects CRM, call recordings, and Slack to surface what your pipeline is trying to tell you.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="case-study.css">
+</head>
+<body class="cs-page">
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="../index.html">PFV</a>
+      <nav class="site-header__nav" aria-label="Primary">
+        <a class="site-header__link" href="../index.html#top">Home</a>
+        <a class="site-header__link" href="../index.html#about">About</a>
+        <a class="site-header__link" href="../index.html#projects">Work</a>
+        <a class="site-header__cta" href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container cs-container">
+
+      <!-- Header -->
+      <div class="cs-header">
+        <a class="cs-back" href="../index.html#projects">← Back to work</a>
+        <div class="cs-tags">
+          <span class="cs-tag">AI Agent</span>
+          <span class="cs-tag">GTM Strategy</span>
+          <span class="cs-tag">RevOps</span>
+          <span class="cs-tag">2026</span>
+        </div>
+        <h1 class="cs-title">You're probably sitting on your GTM strategy and just can't see it (...yet)</h1>
+        <p class="cs-subtitle"><em>A win-loss agent for early-stage AI teams.</em></p>
+      </div>
+
+      <!-- Video -->
+      <div class="cs-video">
+        <div class="cs-video__frame">
+          <iframe
+            src="https://www.youtube.com/embed/j7UX7H8JjfA?si=1nTWe2ZvZR4Pjp27&modestbranding=1&rel=0"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Body -->
+      <div class="cs-body">
+
+        <!-- Section 1 -->
+        <section class="cs-section">
+          <p class="cs-eyebrow">Why I built this</p>
+          <p class="cs-prose">I kept noticing that early teams are closing deals and getting better at it, but almost entirely by feel. What I also know to be true is that the answers to their biggest go-to-market questions are often already sitting in the CRM, call recordings, and Slack threads. The problem is that nobody has the time to connect it, <strong>so I built the thing I would want if I were the founder doing the selling</strong>. It’s an agent that reads everything the team already has and tells them what their own deals are trying to say.</p>
+        </section>
+
+        <!-- Section 2 -->
+        <section class="cs-section">
+          <p class="cs-eyebrow">The problem</p>
+          <h2 class="cs-section-title">The data exists. None of it is connected.</h2>
+          <p class="cs-prose">Early-stage teams have the data to understand their pipeline. They just can't see it, because it lives everywhere. Which leads converted, what was said on the call that stalled, which objection keeps surfacing, why a segment never closes. It all exists somewhere. None of it is connected. So the GTM motion runs on gut feel, and the founder, who knows the answers are in there, never has the hour to dig them out.</p>
+          <p class="cs-prose">This is probably something you've experienced if you're a <strong>Seed to Series A team with real, repeatable sales but no system underneath them</strong>. The founder or a few early hires are still doing the selling. There is enough pipeline activity to hold real patterns, and no way to see them.</p>
+        </section>
+
+        <!-- Section 3 -->
+        <section class="cs-section">
+          <p class="cs-eyebrow">What I built</p>
+          <h2 class="cs-section-title">Connect everything. Surface what repeats.</h2>
+          <p class="cs-prose">I built an agent that connects to the tools your team already uses — your CRM, your AI note-taker, Slack, Notion — and pulls everything tied to deals that were won or lost: notes, transcripts, threads, status changes, outcomes. It cross-references across deals to find what repeats. The output is one email, on whatever cadence you set, with five sections:</p>
+
+          <!-- Email card -->
+          <div class="cs-email-card">
+            <div class="cs-email-card__header">
+              <div class="cs-email-card__header-left">
+                <span class="cs-email-card__subject">Your pipeline spoke. Here's what it said.</span>
+                <span class="cs-email-card__time">Monday 7:02 AM</span>
+              </div>
+              <span class="cs-email-card__badge">GTM Digest</span>
+            </div>
+            <div class="cs-email-card__body">
+              <div class="cs-email-row">
+                <span class="cs-email-row__emoji">1</span>
+                <div class="cs-email-row__content">
+                  <strong>Win signals</strong>
+                  <p>What closing deals have in common</p>
+                </div>
+              </div>
+              <div class="cs-email-row">
+                <span class="cs-email-row__emoji">2</span>
+                <div class="cs-email-row__content">
+                  <strong>Loss analysis</strong>
+                  <p>Where deals fell apart and why</p>
+                </div>
+              </div>
+              <div class="cs-email-row">
+                <span class="cs-email-row__emoji">3</span>
+                <div class="cs-email-row__content">
+                  <strong>Recurring objections</strong>
+                  <p>The same concerns, surfacing across different deals</p>
+                </div>
+              </div>
+              <div class="cs-email-row">
+                <span class="cs-email-row__emoji">4</span>
+                <div class="cs-email-row__content">
+                  <strong>Competitor mentions</strong>
+                  <p>Who you're losing to, in which segments</p>
+                </div>
+              </div>
+              <div class="cs-email-row">
+                <span class="cs-email-row__emoji">5</span>
+                <div class="cs-email-row__content">
+                  <strong>Action items by team</strong>
+                  <p>Split between GTM and product</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="cs-prose">The report shows up Monday morning. The shift is that sales conversations move from "how's the pipeline looking?" to "based on the last four digests, technical SaaS teams convert at twice the rate of traditional SMBs, our pricing objection showed up in 60% of losses, and three prospects asked about a Salesforce integration before moving forward." The ICP stops being a guess. It becomes something the data confirms week over week.</p>
+        </section>
+
+        <!-- Section 4 -->
+        <section class="cs-section">
+          <p class="cs-eyebrow">Where I'd take it next</p>
+          <h2 class="cs-section-title">Three directions it compounds into.</h2>
+
+          <div class="cs-roadmap">
+            <div class="cs-roadmap__card">
+              <div class="cs-roadmap__top">
+                <span class="cs-roadmap__num">01</span>
+                <hr class="cs-roadmap__rule">
+              </div>
+              <strong class="cs-roadmap__title">Per-meeting prep</strong>
+              <p class="cs-roadmap__desc">Before each call, the agent matches the prospect to similar deals that closed and drafts a tailored opener and objection map.</p>
+            </div>
+            <div class="cs-roadmap__card">
+              <div class="cs-roadmap__top">
+                <span class="cs-roadmap__num">02</span>
+                <hr class="cs-roadmap__rule">
+              </div>
+              <strong class="cs-roadmap__title">Playbook refinement</strong>
+              <p class="cs-roadmap__desc">Compounds weekly signals into updates to the sales playbook, flagging when messaging or qualification should change. </p>
+            </div>
+            <div class="cs-roadmap__card">
+              <div class="cs-roadmap__top">
+                <span class="cs-roadmap__num">03</span>
+                <hr class="cs-roadmap__rule">
+              </div>
+              <strong class="cs-roadmap__title">ICP sharpening</strong>
+              <p class="cs-roadmap__desc">Feeds the segments that convert back into the original ICP to validate or challenge it with real data.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Closing quote -->
+        <div class="cs-closing">
+          <blockquote class="cs-quote">
+            The cost of building software has collapsed. The product is no longer the moat. <em class="cs-quote__accent">How fast you learn from the market is.</em> The data to do this is already in your pipeline. The only question is who reads it first.
+          </blockquote>
+          <a class="btn btn--ghost" href="../index.html#contact">Let's talk about this</a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
