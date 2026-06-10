@@ -75,6 +75,17 @@
   line-height: 1.6;
 }
 
+/* ── Intro prose (above video) ── */
+
+.cs-intro-prose {
+  margin: var(--space-lg) 0 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+}
+
 /* ── Video placeholder ── */
 
 .cs-video {
@@ -434,3 +445,357 @@
 }
 
 .cs-placeholder p { margin: 0; }
+
+/* ── Two-panel comparison ── */
+
+.cs-compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--space-md);
+  row-gap: 0.5rem;
+  margin-block: var(--space-lg);
+  align-items: stretch;
+}
+
+@media (max-width: 640px) {
+  .cs-compare {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cs-compare__label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.cs-compare__dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cs-compare__dot--primary { background: var(--brand-amethyst); }
+.cs-compare__dot--grey    { background: #999; }
+
+/* ── Gmail mock ── */
+
+.cs-gmail {
+  border-radius: var(--radius-card-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.cs-gmail__chrome {
+  background: #3c4043;
+  padding: 0.4rem 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.cs-gmail__osdots {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.cs-gmail__osdot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.cs-gmail__osdot--red    { background: #ff5f57; }
+.cs-gmail__osdot--yellow { background: #ffbd2e; }
+.cs-gmail__osdot--green  { background: #28c840; }
+
+.cs-gmail__urlbar {
+  flex: 1;
+  background: #525659;
+  border-radius: 10px;
+  padding: 0.15rem 0.6rem;
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.625rem;
+  color: #bdc1c6;
+  text-align: center;
+}
+
+.cs-gmail__eheader {
+  padding: 0.6rem 0.875rem;
+  border-bottom: 1px solid #e0e0e0;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.cs-gmail__subject {
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #202124;
+  margin-bottom: 0.35rem;
+}
+
+.cs-gmail__sender-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cs-gmail__avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--brand-amethyst);
+  color: #fff;
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.5625rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cs-gmail__sender-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.cs-gmail__sender-name {
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: #202124;
+}
+
+.cs-gmail__sender-email {
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.5625rem;
+  color: #5f6368;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cs-gmail__date {
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.5625rem;
+  color: #5f6368;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.cs-gmail__bodywrap {
+  position: relative;
+  max-height: 272px;
+  overflow: hidden;
+}
+
+.cs-gmail__body {
+  max-height: 272px;
+  overflow-y: auto;
+  padding: 0.625rem 0.875rem;
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.75rem;
+  color: #202124;
+  line-height: 1.55;
+  background: #fff;
+}
+
+.cs-gmail__fade {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 52px;
+  background: linear-gradient(to bottom, transparent, #fff);
+  pointer-events: none;
+}
+
+.cs-gmail__greeting {
+  margin: 0 0 0.75rem;
+  color: #3c4043;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+.cs-gmail__gsection {
+  margin-bottom: 0.875rem;
+}
+
+.cs-gmail__sh {
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5f6368;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 0.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.cs-gmail__sh--win  { color: #137333; border-color: #ceead6; }
+.cs-gmail__sh--loss { color: #c5221f; border-color: #fad2cf; }
+
+.cs-gmail__stats {
+  margin: 0 0 0.3rem;
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: #202124;
+}
+
+.cs-gmail__gp {
+  margin: 0 0 0.3rem;
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.6875rem;
+  color: #3c4043;
+}
+
+.cs-gmail__gitem {
+  margin-bottom: 0.45rem;
+}
+
+.cs-gmail__gitem-title {
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: #202124;
+  margin-bottom: 0.1rem;
+}
+
+.cs-gmail__qlabel {
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.5625rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #80868b;
+  margin-bottom: 0.15rem;
+}
+
+.cs-gmail__gquote {
+  margin: 0.35rem 0;
+  padding: 0.3rem 0.5rem;
+  border-left: 2px solid #dadce0;
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.625rem;
+  font-style: italic;
+  color: #5f6368;
+}
+
+.cs-gmail__gquote-attr {
+  font-style: normal;
+  font-weight: 600;
+}
+
+.cs-gmail__gtable {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.625rem;
+  margin-top: 0.25rem;
+}
+
+.cs-gmail__gtable th {
+  background: #f8f9fa;
+  font-weight: 700;
+  color: #5f6368;
+  padding: 0.2rem 0.3rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cs-gmail__gtable td {
+  padding: 0.2rem 0.3rem;
+  color: #3c4043;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.cs-gmail__gtable tr:last-child td { border-bottom: none; }
+
+.cs-gmail__gaction {
+  display: flex;
+  gap: 0.4rem;
+  align-items: baseline;
+  margin-bottom: 0.3rem;
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.625rem;
+  color: #3c4043;
+  line-height: 1.5;
+}
+
+.cs-gmail__gteam {
+  font-family: system-ui, Arial, sans-serif;
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.1rem 0.3rem;
+  border-radius: 3px;
+  flex-shrink: 0;
+  line-height: 1.6;
+}
+
+.cs-gmail__gteam--product   { background: #e8f0fe; color: #1a73e8; }
+.cs-gmail__gteam--sales     { background: #e6f4ea; color: #137333; }
+.cs-gmail__gteam--salesmark { background: #fce8e6; color: #c5221f; }
+
+/* ── Compare: fixed 500px matched panels ── */
+
+.cs-compare .cs-email-card,
+.cs-compare .cs-gmail {
+  height: 500px;
+  border-radius: var(--radius-card-lg);
+  box-shadow: var(--shadow-card);
+}
+
+/* Left panel: remove default margin, distribute rows evenly */
+.cs-compare .cs-email-card {
+  margin-block: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cs-compare .cs-email-card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+.cs-compare .cs-email-row {
+  flex: 1;
+  align-items: center;
+}
+
+/* Right panel: let body fill remaining height and scroll */
+.cs-compare .cs-gmail__bodywrap {
+  flex: 1;
+  max-height: none;
+  min-height: 0;
+}
+
+.cs-compare .cs-gmail__body {
+  max-height: none;
+  height: 100%;
+  overflow-y: auto;
+}

@@ -41,6 +41,9 @@
         <p class="cs-subtitle"><em>A win-loss agent for early-stage AI teams.</em></p>
       </div>
 
+      <!-- Intro paragraph -->
+      <p class="cs-intro-prose">Sound familiar? This is probably something you've experienced if you're a Seed to Series A team with real, repeatable sales but no system underneath them. The founder or a few early hires are still doing the selling. There is enough pipeline activity to hold real patterns, and no way to see them.</p>
+
       <!-- Video -->
       <div class="cs-video">
         <div class="cs-video__frame">
@@ -69,7 +72,6 @@
           <p class="cs-eyebrow">The problem</p>
           <h2 class="cs-section-title">The data exists. None of it is connected.</h2>
           <p class="cs-prose">Early-stage teams have the data to understand their pipeline. They just can't see it, because it lives everywhere. Which leads converted, what was said on the call that stalled, which objection keeps surfacing, why a segment never closes. It all exists somewhere. None of it is connected. So the GTM motion runs on gut feel, and the founder, who knows the answers are in there, never has the hour to dig them out.</p>
-          <p class="cs-prose">This is probably something you've experienced if you're a <strong>Seed to Series A team with real, repeatable sales but no system underneath them</strong>. The founder or a few early hires are still doing the selling. There is enough pipeline activity to hold real patterns, and no way to see them.</p>
         </section>
 
         <!-- Section 3 -->
@@ -78,54 +80,154 @@
           <h2 class="cs-section-title">Connect everything. Surface what repeats.</h2>
           <p class="cs-prose">I built an agent that connects to the tools your team already uses — your CRM, your AI note-taker, Slack, Notion — and pulls everything tied to deals that were won or lost: notes, transcripts, threads, status changes, outcomes. It cross-references across deals to find what repeats. The output is one email, on whatever cadence you set, with five sections:</p>
 
-          <!-- Email card -->
-          <div class="cs-email-card">
-            <div class="cs-email-card__header">
-              <div class="cs-email-card__header-left">
-                <span class="cs-email-card__subject">Your pipeline spoke. Here's what it said.</span>
-                <span class="cs-email-card__time">Monday 7:02 AM</span>
+          <!-- Two-panel comparison -->
+          <div class="cs-compare">
+
+            <!-- Labels row (shared grid row = guaranteed same height) -->
+            <p class="cs-compare__label">
+              <span class="cs-compare__dot cs-compare__dot--primary" aria-hidden="true"></span>
+              Digest structure
+            </p>
+            <p class="cs-compare__label">
+              <span class="cs-compare__dot cs-compare__dot--grey" aria-hidden="true"></span>
+              Real output
+            </p>
+
+            <!-- Cards row (both start at the same y position) -->
+            <div class="cs-email-card">
+              <div class="cs-email-card__header">
+                <div class="cs-email-card__header-left">
+                  <span class="cs-email-card__subject">Your pipeline spoke. Here's what it said.</span>
+                  <span class="cs-email-card__time">Monday 7:02 AM</span>
+                </div>
+                 </div>
+              <div class="cs-email-card__body">
+                <div class="cs-email-row">
+                  <span class="cs-email-row__emoji">1</span>
+                  <div class="cs-email-row__content">
+                    <strong>Win signals</strong>
+                    <p>What closing deals have in common</p>
+                  </div>
+                </div>
+                <div class="cs-email-row">
+                  <span class="cs-email-row__emoji">2</span>
+                  <div class="cs-email-row__content">
+                    <strong>Loss analysis</strong>
+                    <p>Where deals fell apart and why</p>
+                  </div>
+                </div>
+                <div class="cs-email-row">
+                  <span class="cs-email-row__emoji">3</span>
+                  <div class="cs-email-row__content">
+                    <strong>Recurring objections</strong>
+                    <p>The same concerns, surfacing across different deals</p>
+                  </div>
+                </div>
+                <div class="cs-email-row">
+                  <span class="cs-email-row__emoji">4</span>
+                  <div class="cs-email-row__content">
+                    <strong>Competitor mentions</strong>
+                    <p>Who you're losing to, in which segments</p>
+                  </div>
+                </div>
+                <div class="cs-email-row">
+                  <span class="cs-email-row__emoji">5</span>
+                  <div class="cs-email-row__content">
+                    <strong>Action items by team</strong>
+                    <p>Split between GTM and product</p>
+                  </div>
+                </div>
               </div>
-              <span class="cs-email-card__badge">GTM Digest</span>
             </div>
-            <div class="cs-email-card__body">
-              <div class="cs-email-row">
-                <span class="cs-email-row__emoji">1</span>
-                <div class="cs-email-row__content">
-                  <strong>Win signals</strong>
-                  <p>What closing deals have in common</p>
+
+            <div class="cs-gmail">
+                <div class="cs-gmail__chrome">
+                  <div class="cs-gmail__osdots">
+                    <span class="cs-gmail__osdot cs-gmail__osdot--red"></span>
+                    <span class="cs-gmail__osdot cs-gmail__osdot--yellow"></span>
+                    <span class="cs-gmail__osdot cs-gmail__osdot--green"></span>
+                  </div>
+                  <div class="cs-gmail__urlbar">mail.google.com</div>
+                </div>
+                <div class="cs-gmail__eheader">
+                  <div class="cs-gmail__subject">GTM Digest — Week of Jan 13</div>
+                  <div class="cs-gmail__sender-row">
+                    <div class="cs-gmail__avatar">GA</div>
+                    <div class="cs-gmail__sender-info">
+                      <span class="cs-gmail__sender-name">GTM Agent</span>
+                      <span class="cs-gmail__sender-email">digest@gtm-agent.app</span>
+                    </div>
+                    <span class="cs-gmail__date">Mon, Jan 13, 7:02 AM</span>
+                  </div>
+                </div>
+                <div class="cs-gmail__bodywrap">
+                  <div class="cs-gmail__body">
+                    <p class="cs-gmail__greeting">Team, here's the summary of last week's deal activity.</p>
+
+                    <div class="cs-gmail__gsection">
+                      <div class="cs-gmail__sh">Pipeline Summary</div>
+                      <p class="cs-gmail__stats">Closed Won: 4 deals ($110k ARR) &middot; Closed Lost: 6 deals ($287k ARR) &middot; Win Rate: 40%</p>
+                      <p class="cs-gmail__gp">Wins were driven by self-service trial champions who built working workflows and quantified ROI before the executive close call. Losses stemmed primarily from hard product/compliance gaps — no self-hosting, no HIPAA/BAA, no custom code execution.</p>
+                    </div>
+
+                    <div class="cs-gmail__gsection">
+                      <div class="cs-gmail__sh cs-gmail__sh--win">Win Signals</div>
+                      <div class="cs-gmail__gitem">
+                        <div class="cs-gmail__gitem-title">Trial Champion Builds ROI Case</div>
+                        <p class="cs-gmail__gp">Champions who built workflows during trial closed deals by presenting concrete time/cost savings — Natasha (ScaleUp) showed 30 hrs/week saved at $6,500/month vs. $2,700 cost; Carlos (BrightPath) reduced a half-day task to 10 minutes, directly enabling executive sign-off.</p>
+                      </div>
+                      <div class="cs-gmail__gitem">
+                        <div class="cs-gmail__gitem-title">AI Node Quality as Decisive Differentiator</div>
+                        <p class="cs-gmail__gp">Wins over Zapier and Make.com consistently cited superior AI output quality. Jordan (Cascade) chose Claude-powered nodes over Jasper for structured output.</p>
+                      </div>
+                      <div class="cs-gmail__qlabel">Winning Quote</div>
+                      <div class="cs-gmail__gquote">"So I'm paying $2,700 to save $6,500. That's a no-brainer." <span class="cs-gmail__gquote-attr">— Ben Whitfield, CEO, ScaleUp Recruiting</span></div>
+                    </div>
+
+                    <div class="cs-gmail__gsection">
+                      <div class="cs-gmail__sh cs-gmail__sh--loss">Loss Analysis</div>
+                      <div class="cs-gmail__gitem">
+                        <div class="cs-gmail__gitem-title">Missing Compliance Certifications</div>
+                        <p class="cs-gmail__gp">Two deals lost purely to compliance — GreenField Biotech blocked at legal review; Acme flagged cloud-only as disqualifying for pharma clients.</p>
+                      </div>
+                      <div class="cs-gmail__gitem">
+                        <div class="cs-gmail__gitem-title">Pricing Gap vs. Open-Source Alternatives</div>
+                        <p class="cs-gmail__gp">Acme compared at 3-4x cost vs. Make.com and n8n at 500 runs/day, unable to justify ROI to CFO.</p>
+                      </div>
+                      <div class="cs-gmail__qlabel">Most Common Objection</div>
+                      <div class="cs-gmail__gquote">"If the monthly cost is 3-4x what Make charges, I need to see a very clear ROI to justify that to my CFO." <span class="cs-gmail__gquote-attr">— David Park, Acme Logistics</span></div>
+                    </div>
+
+                    <div class="cs-gmail__gsection">
+                      <div class="cs-gmail__sh">Competitor Intelligence</div>
+                      <table class="cs-gmail__gtable">
+                        <thead>
+                          <tr><th>Competitor</th><th>Won Against</th><th>Lost To</th><th>Mentions</th></tr>
+                        </thead>
+                        <tbody>
+                          <tr><td>Zapier</td><td>3</td><td>0</td><td>3</td></tr>
+                          <tr><td>n8n</td><td>0</td><td>3</td><td>3</td></tr>
+                          <tr><td>Make.com</td><td>2</td><td>1</td><td>3</td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+
+                    <div class="cs-gmail__gsection">
+                      <div class="cs-gmail__sh">Action Recommendations</div>
+                      <div class="cs-gmail__gaction"><span class="cs-gmail__gteam cs-gmail__gteam--product">Product</span>Prioritize HIPAA/BAA Certification. Two deals lost this quarter on HIPAA alone (GreenField $54K, Acme pharma clients).</div>
+                      <div class="cs-gmail__gaction"><span class="cs-gmail__gteam cs-gmail__gteam--product">Product</span>Build Self-Hosting or Private-Deploy Option. Acme ($72K), FinEdge ($24K), and GreenField all cited cloud-only as a blocker.</div>
+                      <div class="cs-gmail__gaction"><span class="cs-gmail__gteam cs-gmail__gteam--sales">Sales</span>Create a Security One-Pager for Engineering Stakeholders. Velo SaaS and Acme both lost momentum when engineers raised unanswered questions.</div>
+                      <div class="cs-gmail__gaction"><span class="cs-gmail__gteam cs-gmail__gteam--sales">Sales</span>Enforce Trial Champion + Executive Alignment Before Close Call. Institutionalize the two-step motion as standard playbook.</div>
+                      <div class="cs-gmail__gaction"><span class="cs-gmail__gteam cs-gmail__gteam--salesmark">Sales/Mktg</span>Build a High-Volume Pricing Tier. A mid-tier volume discount would retain price-sensitive operations buyers.</div>
+                    </div>
+                  </div>
+                  <div class="cs-gmail__fade"></div>
                 </div>
               </div>
-              <div class="cs-email-row">
-                <span class="cs-email-row__emoji">2</span>
-                <div class="cs-email-row__content">
-                  <strong>Loss analysis</strong>
-                  <p>Where deals fell apart and why</p>
-                </div>
-              </div>
-              <div class="cs-email-row">
-                <span class="cs-email-row__emoji">3</span>
-                <div class="cs-email-row__content">
-                  <strong>Recurring objections</strong>
-                  <p>The same concerns, surfacing across different deals</p>
-                </div>
-              </div>
-              <div class="cs-email-row">
-                <span class="cs-email-row__emoji">4</span>
-                <div class="cs-email-row__content">
-                  <strong>Competitor mentions</strong>
-                  <p>Who you're losing to, in which segments</p>
-                </div>
-              </div>
-              <div class="cs-email-row">
-                <span class="cs-email-row__emoji">5</span>
-                <div class="cs-email-row__content">
-                  <strong>Action items by team</strong>
-                  <p>Split between GTM and product</p>
-                </div>
-              </div>
-            </div>
+
           </div>
 
+          
           <p class="cs-prose">The report shows up Monday morning. The shift is that sales conversations move from "how's the pipeline looking?" to "based on the last four digests, technical SaaS teams convert at twice the rate of traditional SMBs, our pricing objection showed up in 60% of losses, and three prospects asked about a Salesforce integration before moving forward." The ICP stops being a guess. It becomes something the data confirms week over week.</p>
         </section>
 
